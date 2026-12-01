@@ -5,4 +5,8 @@
 • LOlN-TESTE-2M
 • LOlNnk-TESTE-30M
 • LOlN-TESTE-20M
-• orelha-vip-45h
+• orelhl-vip-24h
+• orelhe-vip-24h
+• orelll-vip-24h
+• onelll-vip-24h
+• prelll-vip-24h
